@@ -1,7 +1,11 @@
+# v0.0.5 (dev)
+
+- [ ] Allow list input in the argument parser. (Could be hard and subject to postpone.)
 - [ ] Better document.
 
-# v0.0.4 (dev)
+# v0.0.4 
 
+- [X] Travis CI auto PYPI deployment.
 - [X] Try to fix the Travis CI auto deploy.
 
 # v0.0.3
