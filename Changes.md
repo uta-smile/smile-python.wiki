@@ -1,8 +1,11 @@
-# v0.0.3 (dev)
+# v0.0.4 (dev)
+
+- [ ] Better document.
+
+# v0.0.3
 
 - [X] Add required option to `int`, `string`, and `float`.
-- [ ] Remove unnecessary `requests` dependency.
-- [ ] Better document.
+- [X] Remove unnecessary `requests` dependency.
 
 # v0.0.2
 
