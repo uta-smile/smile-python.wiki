@@ -1,6 +1,8 @@
+- [ ] Better document.
+
 # v0.0.4 (dev)
 
-- [ ] Better document.
+- [X] Try to fix the Travis CI auto deploy.
 
 # v0.0.3
 
